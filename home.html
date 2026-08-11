@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jenkins Experiment</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            text-align: center;
+        }
+
+        header {
+            background: #222;
+            color: white;
+            padding: 20px;
+        }
+
+        main {
+            padding: 80px 20px;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        p {
+            color: #666;
+            font-size: 18px;
+        }
+
+        .box {
+            display: inline-block;
+            background: white;
+            padding: 30px 50px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            background: #007bff;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        footer {
+            margin-top: 50px;
+            padding: 15px;
+            background: #222;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Jenkins Experiment</h2>
+    </header>
+
+    <main>
+        <div class="box">
+            <h1>Hello, Jenkins!</h1>
+            <p>This webpage is deployed using a Jenkins CI/CD pipeline.</p>
+
+            <button onclick="showMessage()">
+                Test Website
+            </button>
+
+            <p id="message"></p>
+        </div>
+    </main>
+
+    <footer>
+        <p>CI/CD Experiment using Jenkins</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").innerText =
+                "Jenkins deployment successful!";
+        }
+    </script>
+
+</body>
+</html>
